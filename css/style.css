@@ -1,0 +1,40 @@
+/* styles.css */
+
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    background-color: #2CD622;
+}
+
+.nav-link:hover {
+  color: #2CD622;
+}
+.navbar {
+    background-color: #FFFFFF;
+    border: 0.30px solid #2CD622;
+    border-radius: 10px;
+}
+img {
+    border-radius: 10px;
+    border: 0.30px solid #2CD622;
+}
+
+footer {
+    border: 0.30px solid #2CD622;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+
+.block {
+    border: 0.30px solid #2CD622;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+
+.separator {
+    margin: 8px 8px;
+    color: #2CD622;
+    font-size: 15px;
+}
+
+
