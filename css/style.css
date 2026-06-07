@@ -1,10 +1,46 @@
 /* styles.css */
 
+*::selection {
+    color: #2CD622;
+}
+
+a{
+    text-decoration: none;
+    color: #da84ab;
+}
 
 body {
+    display: grid;
+    gap: 1em;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
-    background-color: #000000;
+    background-color: #ffffff;
     color: #000000;
+}
+
+.navbar{
+    display: flex;
+    margin: 2vh 5vh;
+}
+
+.navbar a{
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #000000;
+    font-weight: 300;
+}
+
+.navbar > div:first-child a{
+    font-size: 35px;
+    text-transform: uppercase; 
+    font-weight: 400;
+}
+
+.dropdown-menu {
+  border-radius: 0;
+}
+
+.dropdown-menu .dropdown-item {
+  font-size: 15px;
 }
 
 .dropdown-item:hover {
@@ -12,35 +48,104 @@ body {
     color: #2CD622;
 }
 
-.nav-link:hover {
-  color: #2CD622;
+.rolling-screen{
+    display: flex;
+    margin: 2vh 5vh;
+    overflow-y: scroll;
+    gap: 30px;
+    height: 55vh;
 }
-.navbar {
-    background-color: #FFFFFF;
-    border: 0.30px solid #000000;
-    border-radius: 10px;
+
+.fions-profilepicture{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
 }
-img {
-    border-radius: 10px;
-    border: 0.30px solid #000000;
+
+.fions-profilepicture img{
+    max-height: 35vh;
+}
+
+.film-discription{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex: 0 0 15vw;
+}
+
+.film-discription h1{
+    font-size: 25px;
+    text-transform: uppercase;
+    justify-content: left;
+
+}
+
+.film-discription h6{
+    font-size: 10px;
+    min-width: 150px;
+    justify-content: right;
+
+}
+
+.figure-caption{
+    font-size: 13px;
+    color: #000000;
+    text-align: justify;
+    flex: 0 0 30vw;
+    min-width: 250px;
+    line-height: 125%;
+}
+
+
+.rolling-images img{
+    height: 50vh;
+}
+
+#iframe-bad-romance {
+  height: 50vh;
+  width: auto;
+  aspect-ratio: 1920 / 1600;
+}
+
+#iframe-nackte-tiere {
+  height: 50vh;
+  width: auto;
+  aspect-ratio: 2048 / 1707;
 }
 
 footer {
-    border: 0.30px solid #000000;
-    background-color: #FFFFFF;
-    border-radius: 10px;
+    font-size: 10px;
+    margin: 2vh 5vh;
+    position: sticky;
 }
 
-.block {
-    border: 0.30px solid #000000;
-    background-color: #FFFFFF;
-    border-radius: 10px;
-}
 
-.separator {
+.separator { 
     margin: 8px 8px;
     color: #000000;
     font-size: 15px;
 }
+
+.aktuelles{
+    display: flex;
+    font-size: 15px;
+    margin: 2vh 5vh;
+
+
+}
+
+
+.impressum{
+    font-size: 10px;
+    margin: 10vh 5vh;
+}
+
+
+
+
+
+
+
+
 
 
