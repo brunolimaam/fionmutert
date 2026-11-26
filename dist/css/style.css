@@ -19,6 +19,8 @@ body {
 
 .navbar{
     display: flex;
+    justify-content: flex-start;
+    gap: 3em;
     margin: 2vh 5vh;
 }
 
@@ -97,20 +99,15 @@ body {
 }
 
 
+.rolling-images{
+    display: flex;
+    flex: none;
+    gap: 30px;
+}
+
 .rolling-images img{
+    flex: none;
     height: 50vh;
-}
-
-#iframe-bad-romance {
-  height: 50vh;
-  width: auto;
-  aspect-ratio: 1920 / 1600;
-}
-
-#iframe-nackte-tiere {
-  height: 50vh;
-  width: auto;
-  aspect-ratio: 2048 / 1707;
 }
 
 footer {
@@ -138,6 +135,72 @@ footer {
 .impressum{
     font-size: 10px;
     margin: 10vh 5vh;
+    max-width: 105ch;
+}
+
+.impressum h1{
+    font-size: 20px;
+}
+
+.impressum h2{
+    font-size: 13px;
+}
+
+.impressum section + h1{
+    margin-top: 30px;
+}
+
+@media (max-width: 767px) {
+    .navbar{
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 1em;
+        white-space: nowrap;
+    }
+
+    .navbar > div:first-child a{
+        font-size: min(35px, 6.5vw);
+    }
+
+    .navbar .dropdown-menu{
+        left: auto;
+        right: 0;
+    }
+
+    .rolling-screen{
+        flex-direction: column;
+        height: auto;
+        overflow: visible;
+        min-width: 0;
+    }
+
+    .film-discription,
+    .figure-caption{
+        flex: none;
+    }
+
+    .fions-profilepicture{
+        align-items: flex-start;
+    }
+
+    .fions-profilepicture img{
+        max-width: 100%;
+    }
+
+    .rolling-images{
+        overflow-x: auto;
+        align-items: flex-start;
+    }
+
+    .rolling-images img{
+        height: auto;
+        max-width: 85vw;
+        max-height: 50vh;
+    }
+
+    footer{
+        text-align: center;
+    }
 }
 
 
